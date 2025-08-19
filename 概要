@@ -1,0 +1,32 @@
+第一阶段：搭建开发环境
+bash# 1. 安装Node.js和React Native CLI
+npm install -g react-native-cli
+
+# 2. 创建项目
+npx react-native init HabitCorrectorAI
+
+# 3. 进入项目目录
+cd HabitCorrectorAI
+第二阶段：添加必要依赖
+bash# 传感器相关
+npm install react-native-sensors
+npm install @react-native-community/geolocation
+npm install react-native-health  # iOS Health Kit
+npm install react-native-google-fit  # Android Health
+
+# 推送通知
+npm install @react-native-push-notification/push-notification
+
+# 数据存储
+npm install @react-native-async-storage/async-storage
+
+# UI组件
+npm install react-native-vector-icons
+npm install react-native-animatable
+第三阶段：核心功能开发
+
+传感器数据采集模块
+AI分析引擎
+个性化推荐系统
+用户交互界面
+数据持久化
